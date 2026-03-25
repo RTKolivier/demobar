@@ -1,0 +1,32 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="demobar.TovarWin"
+        x:CompileBindings="False"
+        Title="TovarWin">
+    <DockPanel>
+		<StackPanel>
+			<StackPanel>
+				
+            </StackPanel>
+            <StackPanel>
+				<ListBox
+                Name="TovarList"
+                SelectionChanged="TovarList_SelectionChanged">
+					<ListBox.ItemTemplate>
+						<DataTemplate>
+							<StackPanel>
+								<TextBlock Text="{Binding TovarTovarname}"></TextBlock>
+                                <TextBlock Text="{Binding TovarCost}"></TextBlock>
+                                <TextBlock Text="{Binding TovarDesc}"></TextBlock>
+                                        <TextBlock Text="{Binding TovarCategoryNavigation.CategoryName}"></TextBlock>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </StackPanel>
+        </StackPanel>
+    </DockPanel>
+</Window>
